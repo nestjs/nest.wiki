@@ -1,6 +1,7 @@
 # Future
 - [ ] [Support `multi` providers](https://github.com/nestjs/nest/issues/770)
 - [ ] [Jobs module](https://github.com/nestjs/nest/issues/404)
+- [ ] [Metrics module](https://github.com/nestjs/nest/issues/967)
 - [ ] Schedulers module
 - [ ] [Custom console commands module](https://github.com/nestjs/nest/issues/1117)
 - [ ] [URLs generator](https://github.com/nestjs/nest/issues/1030)

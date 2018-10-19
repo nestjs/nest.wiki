@@ -14,7 +14,3 @@
 - [ ] Packages:
    - [ ] extract `platform-express` and `platform-fastify` (HTTP)
    - [ ] extract `platform-socketio` and `platform-ws` (WS)
-
-## 5.4.0
-- [ ] [RabbitMQ support](https://github.com/nestjs/nest/pull/887)
-- [ ] [Exclude routes in global prefix](https://github.com/nestjs/nest/pull/1040)

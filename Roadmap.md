@@ -5,7 +5,6 @@
 - [ ] Schedulers module
 - [ ] [Custom console commands module](https://github.com/nestjs/nest/issues/1117)
 - [ ] [URLs generator](https://github.com/nestjs/nest/issues/1030)
-- [ ] [Property-based injection](https://github.com/nestjs/nest/issues/1014)
 
 ## 6.0.0
 - [ ] [TypeScript 3.0+](https://github.com/nestjs/nest/issues/868)

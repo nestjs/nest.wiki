@@ -9,8 +9,8 @@
 
 ## 6.0.0
 - [x] [TypeScript 3.0+](https://github.com/nestjs/nest/issues/868)
-- [ ] [Interceptors chain - fix recursive calls](https://github.com/nestjs/nest/issues/1016)
+- [x] [Interceptors chain - fix recursive calls](https://github.com/nestjs/nest/issues/1016)
 - [x] Remove deprecations (old decorators and deprecated interfaces)
-- [ ] Packages:
-   - [ ] extract `platform-express` and `platform-fastify` (HTTP)
-   - [ ] extract `platform-socketio` and `platform-ws` (WS)
+- [x] Packages:
+   - [x] extract `platform-express` and `platform-fastify` (HTTP)
+   - [x] extract `platform-socketio` and `platform-ws` (WS)
